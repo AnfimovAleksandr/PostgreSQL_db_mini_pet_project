@@ -1,0 +1,277 @@
+product_name,price,category_id,product_id
+Casual Sneakers,39.99,1,1
+Honeycrisp Apple Chips,3.49,2,2
+Garden Hoses with Expandable Features,34.99,3,3
+Maple Glazed Carrots,3.29,4,4
+Ethically-Sourced Coffee Beans,9.99,5,5
+Sweet Potatoes,0.89,6,6
+Smartphone Photography Tripod,29.99,7,7
+Pepperoni Pizza Roll-Ups,5.99,4,8
+Chocolate Mint Cookies,2.29,8,9
+Italian Sausage and Peppers,8.99,9,10
+Sweet Chili Dipping Sauce,2.99,10,11
+Veggie Chips Variety Pack,3.79,2,12
+DIY Candle Kit,34.99,11,13
+Pumpkin Spice Pancake Mix,3.49,12,14
+Blackberry Jam,4.29,10,15
+Kids' Art Easel,58.99,13,16
+Pumpkin Spice Latte Mix,3.29,5,17
+Herb Drying Rack,22.99,3,18
+Kids' Gardening Tools Set,22.99,13,19
+Savory Rice Cakes,2.5,2,20
+Buffalo Chicken Wraps,5.99,14,21
+Ergonomic Gaming Chair,199.99,15,22
+Bamboo Toothbrush,5.99,16,23
+Adjustable Pedicure Footrest,39.99,17,24
+Compact Hair Dryer,29.99,17,25
+Harvest Grain Salad,5.49,18,26
+Tofu,2.49,19,27
+Graphic Sweatshirt,34.99,20,28
+Pork Chops,9.49,9,29
+Fishing Rod,49.99,21,30
+Interactive Plush Toy,34.99,13,31
+Asian Noodle Salad Kit,4.99,18,32
+Smart LED Light Strip,29.99,22,33
+Honey Roasted Peanuts,3.19,2,34
+Wildflower Honey,4.99,10,35
+Weighted Blanket for Adults,59.99,16,36
+Deluxe First Aid Kit,39.99,16,37
+Smart Light Switch,29.99,22,38
+Athletic Jogging Jacket,49.99,23,39
+Teriyaki Stir-Fry Sauce,3.49,10,40
+Cheese Stuffed Jalapenos,5.99,2,41
+Portable Hand Warmer,24.99,24,42
+Pet Leash,15.99,25,43
+Portable Air Compressor,44.99,26,44
+Cold Brew Coffee Maker,34.99,27,45
+Vegetable Stir-Fry Kit,6.99,6,46
+Sweet Potato and Chickpea Bowl,6.49,28,47
+Organic Almond Flour,6.99,8,48
+Golf Polo Shirt,39.99,20,49
+Pistachio Ice Cream,4.99,29,50
+Smart Thermos,39.99,30,51
+Wall-Mounted Organizer,34.99,22,52
+Dark Chocolate Almond Butter Cups,4.99,2,53
+Thai Red Curry Paste,3.99,10,54
+Savory Snack Mix,4.49,2,55
+Toy Building Set,29.99,13,56
+Compressed Towel Tablets,12.99,31,57
+Hummus,4.29,2,58
+Leather Wallet,49.99,24,59
+Cushion Covers,35.0,22,60
+Vanilla Protein Powder,24.99,32,61
+Grapes (red),3.49,6,62
+Tomato Basil Soup,3.49,33,63
+Flavored Instant Oatmeal,2.99,12,64
+Active Racerback Tank,24.99,20,65
+Wrist Support Brace,19.99,16,66
+Plant-Based Cookbook,29.99,34,67
+Classic Caesar Dressing,3.49,10,68
+Camping Tarp,32.99,21,69
+Set of Gardening Gloves with Claws,15.99,3,70
+Reusable Snack Bags,14.99,27,71
+Sea Salt Tortilla Chips,2.49,2,72
+Puff Pastry,5.49,35,73
+Herb-Infused Olive Oil,8.99,36,74
+Colorful Post-It Notes Set,9.99,37,75
+Caribbean Jerk Marinade,3.79,38,76
+Multi-Function Smartphone Holder,12.99,7,77
+Peach Slices in Syrup,2.59,33,78
+Inflatable Pool Float,29.99,21,79
+Toasted Coconut Granola,4.99,12,80
+Lightweight Backpacking Tent,129.99,21,81
+Portable Pet Stroller,89.99,25,82
+Reusable Produce Bags Set,14.99,27,83
+Spicy BBQ Sauce,3.99,10,84
+Travel Mug with Leak-Proof Lid,24.99,27,85
+Sturdy Bookends,22.99,37,86
+Nutty Quinoa Salad,4.99,18,87
+Car Emergency Kit,49.99,26,88
+Essential White Button-Up,44.99,39,89
+Organic Quinoa Chips,3.99,2,90
+Handcrafted Wooden Jewelry Box,39.99,24,91
+Pet Grooming Kit,39.99,25,92
+Wireless Security Camera,109.99,22,93
+Digital Thermostat,59.99,22,94
+Compact Shoe Rack,34.99,22,95
+Vegetable Potstickers,5.99,28,96
+Protein Bar Variety Pack,12.99,2,97
+Honey Garlic Chicken,8.49,9,98
+Basil Lemonade,2.99,5,99
+Quinoa and Kale Salad Kit,5.29,18,100
+Weighted Jump Rope with Counter,14.99,30,101
+Digital Food Thermometer,19.99,27,102
+Self-Inflating Camping Mattress,49.99,21,103
+Smartphone Camera Lens Kit,19.99,40,104
+Compressible Packing Cubes,29.99,31,105
+Classic Watch,99.99,24,106
+Chili Beans in Sauce,1.79,33,107
+Travel Laundry Bag,9.99,31,108
+Raspberry Tart,5.49,33,109
+Rechargeable Hand Warmer,22.99,24,110
+Breezy Off-The-Shoulder Top,34.99,20,111
+Set of Silicone Baking Molds,15.99,27,112
+Black Bean & Corn Salad,3.99,18,113
+Lightweight Rain Jacket,79.99,23,114
+Portable Grill Cover,24.99,21,115
+Whole Roasted Chicken,9.99,41,116
+Dark Chocolate Covered Raisins,3.99,2,117
+Organic Tomato Ketchup,3.49,10,118
+Almond Flour,5.99,8,119
+Jump Rope with Counter,12.99,30,120
+Wireless Charging Pad,19.99,24,121
+Spicy Tuna Rolls,6.49,42,122
+Lockable Bicycle Chain,19.99,21,123
+Bluetooth Headphones,79.99,43,124
+Veggie Lovers Pizza,8.99,4,125
+Energy Bites,3.99,2,126
+Training Soccer Ball,19.99,44,127
+Pasta Sauce Mix,1.29,45,128
+LED Makeup Mirror,39.99,17,129
+Tailgating Set,89.99,21,130
+Sliced Ham,5.49,9,131
+Garlic Herb Seasoning,1.99,46,132
+Stick Vacuums Cleaner,129.99,47,133
+Portable Electric Fan,24.99,22,134
+Fruit and Nut Bars,1.99,2,135
+Chipotle Sauce,3.29,10,136
+Self-Watering Planter,24.99,3,137
+Stainless Steel Grater,14.99,27,138
+Pumpkin Spice Cookies,3.29,35,139
+Barbecue Chicken Pizza,8.99,4,140
+Maple Syrup,6.99,10,141
+Portable Solar Phone Charger,29.99,7,142
+Vegetable Fried Rice Mix,3.99,28,143
+Kids' Art Supplies Kit,29.99,13,144
+Classic Black Dress,79.99,48,145
+Classic White T-Shirt,19.99,20,146
+Honey-Balsamic Vinaigrette,3.39,49,147
+Instant Mashed Potatoes,1.79,50,148
+Classic Baseball Cap,24.99,24,149
+Outdoor Mosquito Repellent Lantern,34.99,21,150
+Zucchini Noodles,3.99,51,151
+Spicy Salsa Verde,3.49,10,152
+Chocolate Raspberry Tart,9.99,35,153
+Hiking Water Bottle with Filter,29.99,21,154
+Video Camera,199.0,7,155
+Vegan Taco Seasoning,2.49,46,156
+Black Bean Soup,3.49,52,157
+Beach Cover-Up,29.99,53,158
+Pasta (Linguine),1.89,54,159
+Peach & Mango Salsa,4.49,2,160
+Zucchini,0.79,6,161
+Herbed Couscous,2.49,55,162
+Vegetarian Stuffed Peppers,4.99,4,163
+Frozen Berry Medley,5.49,4,164
+Whole Chicken,12.99,9,165
+Homestyle Chicken Noodle Soup,2.99,33,166
+Ultra-Thin Laptop Sleeve,19.99,24,167
+Honey Sesame Cashews,4.49,2,168
+Art Supplies Organizer,18.99,56,169
+Cordless Electric Screwdriver,39.99,57,170
+Eco-Friendly Cleaning Cloths,12.99,22,171
+Travel Sewing Kit,12.99,31,172
+Portable Jump Starter,59.99,26,173
+Garlic Butter Sauce,3.59,10,174
+Pressure Washer Accessories Kit,39.99,58,175
+Children's Educational Puzzle,19.99,13,176
+Coconut Almond Granola,4.99,12,177
+Bamboo Utensil Holder,14.99,27,178
+Beef Enchilada Casserole,8.99,14,179
+BBQ Sauce,3.49,10,180
+Red Lentils,1.99,55,181
+Pineapple Coconut Rice Mix,3.99,55,182
+Portable Ice Maker,199.99,27,183
+Coconut Chips,3.59,2,184
+Cheesy Cauliflower Bake,5.49,51,185
+Greek Feta Cheese,4.99,59,186
+Organic Granola Cereal,5.99,12,187
+Almond Flour Bread Mix,4.89,8,188
+Adjustable Pet Feeder,39.99,25,189
+Electric Fondue Pot,39.99,27,190
+Coconut Oil Spray,4.99,36,191
+Maple Bacon Potato Chips,2.89,2,192
+Stainless Steel Water Pitcher,39.99,27,193
+Pasta Maker,39.0,27,194
+Scented Candle Set,24.99,22,195
+Portable Speakers,69.99,43,196
+Kale Salad with Lemon Dressing,4.99,18,197
+Silicone Baking Mat,15.99,27,198
+Leek and Potato Soup,3.29,52,199
+Organic Green Apples,1.49,6,200
+Lemon Pepper Seasoning,3.29,60,201
+Salsa,3.49,10,202
+Herbed Goat Cheese,5.49,61,203
+Sriracha Hot Chili Sauce,2.99,10,204
+Pet Food Storage Container,24.99,25,205
+Vegetable Lentil Soup,3.49,33,206
+Customizable Wall Calendar,24.99,37,207
+Potting Soil,15.99,3,208
+Maple Almond Butter,5.49,62,209
+Whole Grain Cereal,3.49,12,210
+Spinach Feta Wraps,4.29,63,211
+Pet Hair Removal Brush,14.99,25,212
+Air Fryer Oven,149.99,27,213
+Electric Toothbrush,49.95,16,214
+Pita Bread,2.99,35,215
+Bamboo Toothbrush Holder,14.99,16,216
+Luxury Rolling Makeup Case,99.99,17,217
+Rustic Italian Breads,3.99,35,218
+Honey Sriracha Chicken Bites,7.99,4,219
+Animal Paw Print Soap Dispenser,16.99,22,220
+Sweetened Condensed Milk,1.89,33,221
+Maple Cinnamon Granola Bars,3.49,2,222
+Vanilla Pudding Mix,1.29,8,223
+Organic Granola,5.49,12,224
+Electric Screwdriver,59.99,57,225
+Pumpkin Waffles,4.49,12,226
+Non-Slip Yoga Socks,12.99,30,227
+Smart Light Bulbs,34.99,22,228
+Mediterranean Chickpea Bowl,6.49,4,229
+Travel Yoga Mat,34.99,30,230
+Self-Cleaning Cat Litter Box,199.99,25,231
+Tea Set with Infuser,34.99,27,232
+Magnetic Spice Jars,24.99,27,233
+Stainless Steel Cutlery Set,29.99,27,234
+Cereal Dispenser with Portion Control,24.99,27,235
+Decorative Throw Blanket,39.99,22,236
+Chic Jumpsuit,89.99,64,237
+Vegetable Sushi Rolls,5.99,14,238
+Cucumber Lime Sparkling Water,1.49,5,239
+Chickpea Salad Deluxe,4.29,6,240
+Smartphone Stand,15.49,24,241
+Pasta Primavera Kit,7.49,65,242
+Silicone Wine Glasses,22.99,21,243
+Insulated Wine Tote,24.99,24,244
+Electric Food Slicer,99.99,27,245
+Pet Water Fountain,39.99,25,246
+Fitness Resistance Bands,29.99,30,247
+Adjustable Resistance Bands,39.99,30,248
+Canned Sardines,3.29,42,249
+Pepperoni Pizza Rolls,6.99,2,250
+Maple Cinnamon Almonds,4.29,66,251
+Puzzle,27.99,13,252
+Overnight Hiking Backpack,79.99,21,253
+Air Purifier,129.99,22,254
+Peach Mango Smoothie Mix,5.99,5,255
+Brown Sugar,1.79,8,256
+Mediterranean Olives,6.49,10,257
+Low-Fat Cottage Cheese,2.99,59,258
+Graphic Hoodie,49.99,23,259
+Sweet and Sour Sauce,2.79,10,260
+Kale Chips,3.99,2,261
+Repair Tool Set for Home Improvement,29.99,57,262
+Peach Yogurt,1.29,59,263
+Fashionable Belt Bag,34.99,24,264
+Pumpkin Ice Cream,4.99,4,265
+Egg Noodles,2.29,55,266
+Smart Home Hub,99.99,22,267
+Sliced Avocado,2.79,6,268
+Roasted Garlic Pasta Sauce,4.99,45,269
+Cinnamon Ice Cream,4.99,29,270
+Oven Mitts,15.99,27,271
+Siphon Coffee Maker,49.99,27,272
+Cranberry Juice,3.69,5,273
+Smartwatch,199.99,67,274
+Non-Stick Baking Sheets,29.99,27,275
+Coconut Cream Pie,9.49,35,276

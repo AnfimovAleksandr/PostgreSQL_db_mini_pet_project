@@ -1,0 +1,762 @@
+order_id,customer_id,order_datetime,status,payment_method
+1,235,2023-03-04 23:31:26,Processing,PayPal
+2,195,2022-12-10 12:00:55,Shipped,Credit Card
+3,231,2024-07-19 05:08:16,Delivered,PayPal
+4,51,2024-08-25 06:07:58,Delivered,PayPal
+5,38,2022-11-30 16:25:31,Processing,PayPal
+7,322,2023-02-27 18:36:09,Shipped,Cash on Delivery
+8,82,2023-09-22 02:24:57,Delivered,Cash on Delivery
+9,85,2024-06-01 05:25:40,Shipped,PayPal
+10,22,2022-11-14 17:13:36,Delivered,Credit Card
+11,126,2024-04-11 22:53:36,Shipped,PayPal
+12,195,2022-11-20 07:46:31,Processing,PayPal
+14,264,2024-12-31 22:08:48,Delivered,Cash on Delivery
+15,159,2023-12-19 12:01:05,Shipped,Credit Card
+17,143,2023-05-19 20:19:03,Shipped,Credit Card
+21,218,2023-09-03 00:45:36,Processing,PayPal
+23,148,2022-10-02 21:57:37,Processing,Cash on Delivery
+24,255,2023-08-29 03:32:08,Delivered,PayPal
+26,131,2022-12-05 23:11:06,Processing,Credit Card
+27,166,2023-10-04 15:38:20,Delivered,PayPal
+30,179,2024-03-17 20:47:42,Delivered,PayPal
+31,106,2023-02-27 18:55:18,Processing,Cash on Delivery
+32,254,2024-09-12 08:55:41,Delivered,Credit Card
+33,318,2025-04-05 13:54:38,Processing,PayPal
+34,40,2023-05-17 05:51:02,Processing,Credit Card
+35,82,2023-04-21 01:15:54,Processing,PayPal
+36,184,2023-02-26 10:29:51,Delivered,Cash on Delivery
+38,242,2023-05-27 19:37:27,Delivered,PayPal
+39,119,2024-04-23 09:44:49,Shipped,Credit Card
+40,95,2023-12-17 14:36:15,Delivered,PayPal
+41,169,2023-02-25 08:59:40,Delivered,Cash on Delivery
+42,52,2025-04-11 17:42:46,Processing,Cash on Delivery
+43,235,2023-10-14 04:18:59,Delivered,Cash on Delivery
+44,189,2025-02-06 22:38:17,Delivered,Cash on Delivery
+45,170,2024-08-06 20:32:22,Processing,PayPal
+46,347,2024-02-08 18:25:11,Delivered,Credit Card
+47,187,2024-05-11 10:39:51,Delivered,Credit Card
+48,248,2022-12-02 11:55:55,Processing,Cash on Delivery
+49,144,2024-02-26 09:07:50,Shipped,Cash on Delivery
+51,123,2023-04-22 21:44:56,Delivered,Credit Card
+53,16,2025-08-19 12:29:16,Shipped,Credit Card
+54,329,2024-01-03 07:12:19,Processing,PayPal
+56,206,2024-07-18 19:12:05,Shipped,Credit Card
+57,167,2023-11-06 14:59:48,Shipped,Cash on Delivery
+58,138,2024-09-26 10:08:17,Processing,PayPal
+60,181,2023-05-05 12:33:14,Delivered,Credit Card
+61,112,2023-02-12 15:48:17,Processing,Credit Card
+62,113,2024-06-24 19:30:54,Shipped,PayPal
+63,281,2025-03-01 15:28:39,Shipped,Cash on Delivery
+64,303,2025-04-20 16:36:41,Delivered,Cash on Delivery
+65,148,2024-03-25 17:13:48,Delivered,Credit Card
+66,36,2024-09-01 00:59:39,Processing,Credit Card
+67,64,2025-06-24 13:46:37,Shipped,Credit Card
+68,371,2025-05-31 06:20:42,Delivered,Cash on Delivery
+69,126,2023-04-20 03:20:56,Delivered,Credit Card
+70,131,2024-07-06 00:10:13,Delivered,PayPal
+71,357,2023-04-30 02:59:42,Shipped,PayPal
+73,196,2022-10-10 07:14:07,Delivered,Credit Card
+74,102,2024-11-23 00:01:11,Delivered,Cash on Delivery
+75,78,2023-06-15 12:20:02,Shipped,Credit Card
+77,98,2022-09-01 07:26:38,Shipped,Cash on Delivery
+78,324,2025-07-14 23:49:39,Delivered,Cash on Delivery
+79,165,2023-06-10 02:51:44,Delivered,PayPal
+81,78,2025-02-25 12:07:54,Delivered,PayPal
+82,68,2025-07-23 02:36:55,Processing,Cash on Delivery
+83,288,2025-02-18 19:50:03,Delivered,PayPal
+85,338,2023-10-22 06:17:54,Delivered,PayPal
+86,250,2024-11-29 04:09:57,Processing,Cash on Delivery
+87,199,2025-07-14 20:49:06,Processing,Credit Card
+88,220,2022-11-18 11:41:29,Shipped,PayPal
+89,283,2023-05-16 10:04:51,Processing,Credit Card
+90,194,2023-11-11 16:16:30,Delivered,PayPal
+93,11,2024-06-12 15:56:40,Shipped,PayPal
+94,251,2024-01-14 15:11:11,Delivered,Cash on Delivery
+95,41,2024-10-29 07:18:34,Processing,Cash on Delivery
+97,309,2024-05-07 06:41:59,Processing,PayPal
+99,173,2023-11-12 00:31:30,Shipped,Credit Card
+100,365,2023-06-05 09:01:06,Delivered,Credit Card
+101,34,2023-04-10 15:45:38,Processing,PayPal
+102,103,2022-12-19 19:42:14,Processing,PayPal
+103,216,2024-10-30 22:35:52,Processing,Credit Card
+105,10,2022-10-26 06:18:52,Processing,Cash on Delivery
+106,102,2024-08-15 04:50:55,Delivered,Cash on Delivery
+107,90,2023-07-12 01:31:18,Processing,PayPal
+109,262,2023-10-07 04:16:22,Shipped,Cash on Delivery
+111,50,2024-07-15 17:03:42,Delivered,Cash on Delivery
+112,272,2022-12-07 13:37:43,Shipped,Cash on Delivery
+113,275,2023-05-26 09:00:16,Delivered,PayPal
+115,87,2024-12-24 05:44:42,Shipped,Credit Card
+116,198,2023-05-05 03:38:55,Delivered,Cash on Delivery
+117,360,2024-01-10 20:29:25,Delivered,Cash on Delivery
+119,278,2025-02-22 14:59:49,Processing,Credit Card
+120,375,2024-06-11 19:05:23,Shipped,Credit Card
+121,342,2023-08-16 19:00:17,Shipped,PayPal
+123,182,2025-08-02 20:37:45,Shipped,Credit Card
+125,377,2023-05-23 12:26:09,Delivered,PayPal
+126,186,2022-09-18 11:45:57,Delivered,Cash on Delivery
+127,224,2025-03-03 13:16:41,Delivered,Cash on Delivery
+130,279,2023-04-18 01:33:14,Processing,Credit Card
+131,94,2023-08-30 03:46:49,Shipped,Credit Card
+132,259,2022-10-15 02:55:33,Processing,Cash on Delivery
+134,273,2024-08-30 20:38:48,Processing,Cash on Delivery
+135,162,2024-06-20 01:34:52,Delivered,PayPal
+136,249,2024-03-22 22:08:13,Delivered,Credit Card
+137,10,2025-02-21 13:12:34,Processing,PayPal
+138,40,2024-11-02 21:07:39,Shipped,PayPal
+139,86,2024-12-18 19:32:14,Shipped,PayPal
+140,183,2025-03-15 21:14:23,Shipped,PayPal
+141,347,2025-01-30 02:28:08,Delivered,Cash on Delivery
+142,372,2023-10-10 23:07:09,Shipped,Cash on Delivery
+143,115,2023-03-21 23:40:20,Shipped,PayPal
+144,4,2024-09-09 17:35:02,Shipped,PayPal
+145,328,2025-01-03 12:17:02,Delivered,Credit Card
+146,130,2025-07-04 06:11:49,Processing,Cash on Delivery
+150,198,2024-09-17 06:21:41,Processing,PayPal
+153,123,2025-04-17 06:00:29,Shipped,PayPal
+154,338,2025-05-06 23:30:02,Shipped,Cash on Delivery
+156,342,2024-09-21 10:23:09,Shipped,Credit Card
+157,219,2024-02-20 20:38:24,Shipped,PayPal
+159,25,2024-08-22 02:40:47,Delivered,Cash on Delivery
+160,60,2025-01-12 13:38:17,Shipped,Cash on Delivery
+161,113,2025-06-12 02:25:59,Shipped,Credit Card
+162,41,2023-09-18 22:02:52,Processing,Cash on Delivery
+163,98,2023-11-01 16:56:51,Delivered,PayPal
+164,82,2024-04-14 16:56:35,Shipped,PayPal
+166,207,2025-01-12 04:23:52,Shipped,Credit Card
+167,23,2023-06-14 12:31:58,Delivered,Cash on Delivery
+169,49,2025-04-28 02:23:14,Delivered,Credit Card
+170,24,2025-08-20 07:01:37,Delivered,Credit Card
+171,156,2023-02-02 04:06:21,Delivered,Credit Card
+172,185,2025-03-10 19:19:40,Delivered,Credit Card
+173,190,2024-04-25 13:31:24,Shipped,Credit Card
+176,374,2023-08-30 15:06:52,Shipped,Credit Card
+177,289,2025-02-15 09:32:13,Shipped,PayPal
+178,204,2023-08-17 07:19:26,Processing,Cash on Delivery
+179,73,2023-11-26 05:42:42,Processing,Credit Card
+180,159,2023-03-21 22:43:50,Delivered,Credit Card
+181,86,2025-06-19 18:24:54,Processing,PayPal
+182,61,2025-01-06 13:09:17,Shipped,Cash on Delivery
+183,63,2025-08-03 00:55:41,Shipped,Cash on Delivery
+184,171,2023-09-08 19:39:16,Delivered,Cash on Delivery
+186,129,2023-09-04 10:52:52,Processing,Credit Card
+187,228,2023-05-21 20:55:50,Processing,PayPal
+188,89,2023-10-29 04:29:08,Shipped,PayPal
+189,229,2023-10-20 15:00:04,Delivered,PayPal
+192,354,2024-07-21 07:12:20,Shipped,Cash on Delivery
+193,197,2024-08-02 17:52:59,Delivered,Cash on Delivery
+196,108,2023-09-16 16:11:03,Processing,Credit Card
+201,348,2025-07-31 21:38:32,Processing,Cash on Delivery
+202,49,2023-08-11 05:23:35,Shipped,Credit Card
+203,160,2025-03-22 13:21:24,Delivered,PayPal
+204,246,2023-04-27 22:02:42,Delivered,Credit Card
+206,365,2023-01-31 01:41:05,Shipped,Cash on Delivery
+207,234,2023-08-28 02:30:25,Processing,PayPal
+208,206,2024-02-26 22:09:03,Processing,Credit Card
+209,245,2023-01-27 16:23:55,Delivered,Cash on Delivery
+210,156,2024-03-29 14:36:21,Delivered,Credit Card
+211,112,2022-12-24 19:31:28,Processing,Credit Card
+213,77,2022-12-23 05:50:37,Delivered,Credit Card
+214,244,2024-05-03 19:25:49,Shipped,Cash on Delivery
+215,207,2024-06-20 23:35:38,Shipped,Cash on Delivery
+216,187,2023-08-16 14:22:44,Processing,Cash on Delivery
+217,81,2025-07-17 21:34:22,Delivered,Credit Card
+221,30,2022-10-05 11:33:51,Shipped,Credit Card
+222,129,2024-04-12 15:50:36,Delivered,PayPal
+223,51,2023-10-12 04:11:21,Processing,Credit Card
+224,360,2024-11-28 15:54:01,Delivered,Credit Card
+225,180,2023-07-10 16:59:02,Delivered,Cash on Delivery
+226,185,2022-12-21 17:17:49,Shipped,Cash on Delivery
+227,158,2024-05-29 19:34:09,Delivered,PayPal
+228,177,2024-02-26 18:38:07,Processing,Cash on Delivery
+230,222,2025-05-28 14:44:05,Processing,Cash on Delivery
+231,282,2024-12-18 22:16:45,Processing,PayPal
+232,336,2024-10-30 11:51:18,Shipped,Cash on Delivery
+235,201,2024-07-04 10:38:01,Delivered,PayPal
+236,250,2024-11-16 18:10:10,Shipped,PayPal
+237,250,2024-10-29 11:43:52,Shipped,Credit Card
+238,139,2023-04-28 05:28:34,Processing,Cash on Delivery
+239,132,2024-07-31 13:22:52,Delivered,Cash on Delivery
+241,17,2024-05-07 00:23:16,Delivered,PayPal
+242,142,2023-12-21 12:16:02,Delivered,Cash on Delivery
+243,22,2024-01-19 17:04:10,Processing,Cash on Delivery
+244,225,2024-03-02 23:50:00,Processing,PayPal
+246,100,2025-01-19 15:43:09,Delivered,Cash on Delivery
+247,15,2022-11-19 12:17:38,Delivered,Credit Card
+248,51,2024-02-08 14:42:15,Shipped,Credit Card
+250,190,2025-04-20 21:20:52,Delivered,PayPal
+253,77,2023-04-29 20:46:18,Delivered,PayPal
+254,363,2023-12-01 12:43:42,Delivered,Credit Card
+255,118,2025-05-18 19:48:08,Shipped,PayPal
+256,220,2025-02-10 00:59:28,Shipped,Cash on Delivery
+257,359,2025-05-08 10:17:21,Shipped,Cash on Delivery
+258,376,2025-07-02 15:29:06,Delivered,Credit Card
+259,203,2024-11-10 04:56:11,Delivered,PayPal
+260,72,2023-10-07 16:02:39,Delivered,Cash on Delivery
+261,376,2025-03-09 08:23:19,Processing,PayPal
+263,129,2022-10-22 18:27:46,Shipped,PayPal
+264,110,2024-01-21 12:30:15,Processing,PayPal
+265,159,2025-01-03 18:03:26,Shipped,Credit Card
+266,316,2025-01-02 02:54:18,Delivered,PayPal
+267,354,2025-01-27 08:23:41,Processing,Cash on Delivery
+268,339,2024-02-28 06:23:42,Processing,Cash on Delivery
+269,73,2025-04-05 00:43:02,Processing,Cash on Delivery
+270,345,2025-01-06 18:20:29,Processing,Credit Card
+272,137,2024-09-23 01:42:46,Processing,PayPal
+274,160,2024-05-27 05:00:36,Delivered,Cash on Delivery
+277,185,2023-04-01 08:23:30,Shipped,Credit Card
+278,73,2024-05-14 22:42:29,Shipped,Credit Card
+284,97,2024-04-14 22:55:59,Delivered,Credit Card
+285,139,2023-08-08 17:16:34,Processing,PayPal
+286,29,2025-04-06 16:47:33,Shipped,Cash on Delivery
+287,55,2023-03-26 00:45:47,Delivered,PayPal
+288,100,2024-06-05 10:38:46,Delivered,Credit Card
+290,371,2023-12-31 19:23:13,Shipped,Cash on Delivery
+291,322,2025-02-22 16:19:04,Processing,Cash on Delivery
+292,96,2023-02-08 16:10:22,Delivered,Credit Card
+293,93,2023-07-11 12:17:56,Shipped,Credit Card
+294,232,2024-05-13 22:18:06,Processing,Cash on Delivery
+295,126,2025-04-30 21:00:27,Processing,Credit Card
+296,98,2023-05-21 19:06:09,Delivered,Credit Card
+298,219,2024-09-26 13:42:45,Processing,Credit Card
+299,7,2023-08-13 00:58:42,Processing,Credit Card
+300,201,2024-09-29 18:01:31,Delivered,PayPal
+301,99,2023-03-30 13:44:35,Delivered,Cash on Delivery
+302,252,2025-06-20 23:18:51,Processing,PayPal
+305,43,2024-02-27 23:01:40,Delivered,Credit Card
+306,101,2022-11-22 03:09:00,Delivered,PayPal
+307,127,2025-08-10 01:35:49,Shipped,Credit Card
+310,132,2024-01-31 14:59:04,Delivered,PayPal
+311,271,2024-03-22 14:49:25,Processing,Cash on Delivery
+312,37,2025-05-02 17:10:28,Shipped,Credit Card
+315,294,2025-02-17 00:47:44,Delivered,Credit Card
+316,306,2024-06-28 18:53:04,Shipped,Cash on Delivery
+317,145,2024-07-18 10:44:25,Processing,PayPal
+319,345,2025-05-24 16:51:37,Delivered,PayPal
+320,78,2024-01-13 12:25:08,Processing,PayPal
+321,40,2024-02-26 18:02:56,Delivered,Credit Card
+322,63,2022-08-28 18:29:25,Shipped,PayPal
+324,216,2024-09-21 01:30:14,Shipped,PayPal
+325,206,2025-02-13 09:08:25,Delivered,PayPal
+327,359,2023-04-27 13:32:41,Shipped,PayPal
+328,56,2023-01-31 02:17:01,Delivered,Credit Card
+329,359,2025-06-13 02:53:01,Shipped,Credit Card
+330,65,2025-07-09 07:53:15,Shipped,Cash on Delivery
+331,198,2025-06-10 20:58:03,Delivered,Credit Card
+332,98,2024-01-17 21:22:54,Processing,Cash on Delivery
+334,222,2023-08-27 07:47:34,Processing,PayPal
+335,94,2024-04-18 00:28:03,Processing,Cash on Delivery
+336,237,2024-06-21 22:02:41,Delivered,PayPal
+337,269,2024-12-07 08:48:07,Delivered,Cash on Delivery
+338,250,2024-03-09 04:43:29,Shipped,PayPal
+339,372,2023-09-27 17:19:41,Shipped,Credit Card
+340,272,2023-02-17 23:59:12,Delivered,Credit Card
+341,198,2023-11-06 21:42:19,Delivered,PayPal
+342,49,2024-06-18 07:25:50,Delivered,Cash on Delivery
+343,265,2023-05-13 06:28:14,Processing,Cash on Delivery
+344,28,2024-11-16 06:59:49,Shipped,PayPal
+345,312,2023-03-20 19:56:27,Processing,PayPal
+346,53,2023-08-07 16:34:48,Shipped,PayPal
+347,373,2023-05-30 17:56:25,Delivered,Cash on Delivery
+348,319,2025-02-13 03:33:27,Delivered,Credit Card
+349,176,2022-10-29 10:33:13,Shipped,Cash on Delivery
+350,212,2023-04-09 00:07:21,Processing,Credit Card
+353,235,2025-03-30 04:52:48,Shipped,PayPal
+354,347,2024-05-04 07:19:19,Delivered,Credit Card
+355,87,2024-12-11 21:46:09,Processing,Credit Card
+356,368,2023-05-12 21:06:53,Shipped,PayPal
+357,269,2023-06-30 22:35:11,Delivered,Cash on Delivery
+358,244,2023-11-27 05:56:40,Shipped,Cash on Delivery
+359,316,2025-03-10 09:02:52,Shipped,PayPal
+360,302,2024-03-16 15:49:27,Shipped,Cash on Delivery
+361,98,2024-11-04 19:02:41,Processing,Cash on Delivery
+362,49,2025-05-15 14:56:51,Processing,PayPal
+363,159,2024-10-13 03:07:49,Shipped,PayPal
+364,353,2024-01-16 11:53:19,Delivered,Cash on Delivery
+365,250,2025-04-29 16:02:24,Processing,PayPal
+366,288,2024-06-26 19:08:36,Shipped,PayPal
+367,261,2025-01-02 10:23:50,Processing,Credit Card
+370,365,2025-05-31 18:42:58,Processing,PayPal
+371,282,2024-06-20 12:21:00,Shipped,Credit Card
+372,27,2024-05-12 02:34:57,Delivered,Credit Card
+373,98,2023-07-28 22:06:46,Delivered,Credit Card
+374,53,2022-11-15 11:55:49,Shipped,PayPal
+375,69,2022-11-06 00:51:25,Delivered,Credit Card
+376,265,2025-08-21 00:32:32,Delivered,PayPal
+377,216,2025-05-17 03:14:46,Processing,PayPal
+378,138,2022-12-04 09:38:15,Processing,PayPal
+379,118,2024-11-29 01:45:13,Processing,PayPal
+382,128,2025-06-16 00:36:42,Processing,Cash on Delivery
+383,295,2023-12-08 04:04:24,Shipped,Credit Card
+384,234,2025-07-08 14:00:34,Delivered,Credit Card
+385,125,2023-05-30 03:27:20,Delivered,Credit Card
+386,36,2025-06-18 16:15:38,Processing,Credit Card
+387,52,2023-05-20 08:58:32,Delivered,PayPal
+388,193,2023-11-05 07:02:11,Delivered,Credit Card
+389,254,2025-06-19 06:23:14,Shipped,Credit Card
+393,148,2023-05-06 07:44:30,Shipped,Credit Card
+394,257,2024-11-28 16:07:56,Processing,Cash on Delivery
+395,55,2023-11-22 07:29:45,Delivered,Cash on Delivery
+396,6,2025-08-15 20:02:37,Processing,PayPal
+397,45,2025-01-20 18:00:12,Shipped,PayPal
+399,253,2022-12-18 04:57:51,Shipped,PayPal
+401,338,2022-12-17 00:42:02,Processing,Credit Card
+402,28,2024-07-02 08:16:13,Shipped,Credit Card
+403,368,2024-04-18 16:56:28,Delivered,Cash on Delivery
+404,102,2025-02-07 21:44:56,Shipped,Credit Card
+405,321,2024-01-31 14:53:12,Shipped,PayPal
+406,30,2025-04-12 12:30:14,Processing,Cash on Delivery
+407,248,2023-04-28 21:45:43,Processing,PayPal
+408,210,2025-03-08 02:41:44,Delivered,PayPal
+410,156,2025-08-13 23:59:21,Delivered,Cash on Delivery
+411,31,2024-12-18 14:23:27,Shipped,PayPal
+412,57,2025-06-06 20:26:41,Processing,Credit Card
+413,45,2024-02-02 19:32:29,Shipped,PayPal
+414,342,2023-07-27 23:21:17,Shipped,Credit Card
+415,369,2024-06-29 10:45:42,Processing,Credit Card
+416,10,2024-03-16 18:53:40,Delivered,Cash on Delivery
+417,273,2022-10-04 00:09:50,Delivered,Credit Card
+419,257,2024-11-16 20:47:44,Processing,Cash on Delivery
+420,222,2025-02-19 22:29:07,Processing,PayPal
+421,245,2025-01-24 14:19:37,Delivered,PayPal
+422,205,2025-02-22 05:46:58,Processing,Cash on Delivery
+423,34,2023-01-02 02:52:17,Delivered,Cash on Delivery
+425,16,2022-10-12 18:22:16,Shipped,PayPal
+426,357,2025-08-20 05:03:34,Processing,Cash on Delivery
+428,226,2025-07-27 09:02:04,Processing,Credit Card
+429,79,2022-12-12 13:47:17,Processing,Cash on Delivery
+430,125,2023-09-16 13:17:39,Shipped,Cash on Delivery
+432,104,2023-01-09 00:22:43,Delivered,Credit Card
+433,375,2025-05-13 06:03:04,Delivered,Credit Card
+436,77,2023-09-27 18:49:14,Delivered,Credit Card
+437,58,2023-06-05 05:23:21,Processing,Credit Card
+438,30,2023-08-12 15:43:59,Shipped,PayPal
+440,101,2022-09-06 19:06:33,Shipped,Cash on Delivery
+442,129,2024-07-18 09:59:58,Processing,Credit Card
+444,160,2024-03-30 03:05:57,Shipped,PayPal
+445,109,2024-12-04 22:53:49,Delivered,Credit Card
+447,279,2025-02-08 21:57:12,Delivered,PayPal
+449,173,2025-07-06 19:12:13,Processing,Cash on Delivery
+450,367,2025-06-29 03:28:56,Delivered,Credit Card
+451,109,2023-06-19 21:06:40,Processing,Credit Card
+452,162,2023-01-07 07:55:28,Delivered,Credit Card
+453,166,2022-12-04 17:10:55,Shipped,Cash on Delivery
+454,253,2024-08-16 21:29:16,Processing,Credit Card
+457,284,2024-08-28 03:45:04,Shipped,Credit Card
+458,166,2023-03-06 12:18:30,Processing,PayPal
+459,368,2025-01-04 08:54:15,Processing,Credit Card
+460,89,2022-11-29 11:44:51,Shipped,Credit Card
+462,121,2024-11-26 23:10:23,Delivered,PayPal
+463,12,2023-12-19 08:16:47,Shipped,PayPal
+466,309,2025-05-25 17:41:58,Processing,Credit Card
+468,268,2022-11-03 02:05:00,Processing,Cash on Delivery
+469,116,2023-03-24 01:37:41,Shipped,PayPal
+472,303,2024-01-12 00:14:37,Shipped,PayPal
+473,338,2023-07-15 16:51:40,Processing,Credit Card
+474,283,2023-06-01 07:36:12,Processing,Credit Card
+475,160,2023-02-23 12:33:12,Processing,Cash on Delivery
+476,295,2023-09-11 10:14:42,Delivered,Cash on Delivery
+477,249,2022-12-07 12:34:16,Delivered,Cash on Delivery
+479,13,2025-08-19 22:16:34,Processing,Credit Card
+480,62,2023-01-28 05:19:18,Delivered,PayPal
+481,139,2024-04-22 10:31:01,Processing,Credit Card
+482,215,2023-11-02 04:43:40,Processing,Credit Card
+484,297,2023-04-29 20:32:40,Processing,Cash on Delivery
+486,318,2022-12-21 09:01:42,Delivered,PayPal
+487,131,2025-03-10 10:32:50,Delivered,PayPal
+488,40,2023-04-04 18:36:24,Processing,Cash on Delivery
+489,210,2025-04-13 06:55:24,Processing,PayPal
+490,61,2024-12-20 22:15:48,Shipped,PayPal
+491,4,2023-02-27 21:11:51,Processing,Credit Card
+492,218,2024-09-19 05:18:31,Shipped,Cash on Delivery
+493,262,2024-06-17 14:42:25,Shipped,Cash on Delivery
+494,1,2024-12-20 06:29:41,Shipped,Cash on Delivery
+496,157,2022-12-05 01:05:01,Shipped,Credit Card
+497,173,2025-04-18 19:03:19,Processing,Credit Card
+498,29,2024-06-01 02:21:39,Shipped,PayPal
+500,352,2024-07-17 18:41:35,Shipped,PayPal
+501,193,2024-05-27 03:00:24,Delivered,Credit Card
+502,240,2025-06-18 14:48:10,Processing,Credit Card
+503,339,2023-09-29 16:54:23,Shipped,PayPal
+504,160,2024-09-01 23:12:32,Processing,PayPal
+505,19,2023-08-05 12:47:16,Delivered,Credit Card
+506,353,2025-02-27 19:52:15,Processing,PayPal
+508,301,2024-03-11 01:59:31,Delivered,Cash on Delivery
+509,228,2025-04-06 10:43:38,Delivered,Credit Card
+510,215,2025-07-06 11:57:45,Delivered,PayPal
+511,171,2023-03-26 20:41:53,Shipped,Cash on Delivery
+512,289,2024-10-17 11:56:46,Delivered,Cash on Delivery
+514,144,2024-11-11 11:04:01,Shipped,Credit Card
+515,291,2025-05-04 01:28:29,Processing,Credit Card
+516,190,2024-11-12 05:45:25,Processing,Cash on Delivery
+518,25,2025-05-07 07:16:34,Delivered,Cash on Delivery
+519,43,2024-09-01 08:39:26,Delivered,Cash on Delivery
+520,147,2023-01-16 17:21:48,Processing,Credit Card
+521,204,2024-04-29 17:31:57,Shipped,Credit Card
+523,97,2022-09-15 07:41:25,Delivered,PayPal
+525,144,2024-05-08 14:33:57,Delivered,PayPal
+526,362,2025-08-23 13:52:58,Shipped,Cash on Delivery
+528,374,2025-08-15 12:11:35,Delivered,Cash on Delivery
+529,60,2024-12-27 19:26:57,Delivered,Cash on Delivery
+532,284,2024-09-22 08:12:46,Processing,Credit Card
+533,340,2024-06-16 15:58:41,Processing,Cash on Delivery
+534,65,2025-04-28 08:41:54,Delivered,Credit Card
+535,314,2023-11-05 16:57:45,Processing,PayPal
+536,344,2025-04-15 23:14:31,Shipped,PayPal
+537,148,2024-11-09 18:54:07,Shipped,Cash on Delivery
+538,292,2025-07-24 16:49:15,Shipped,Credit Card
+539,277,2025-01-03 03:58:04,Delivered,Credit Card
+540,347,2024-08-19 03:50:38,Shipped,PayPal
+541,257,2023-03-01 18:12:13,Processing,Cash on Delivery
+542,167,2024-08-14 23:22:41,Delivered,PayPal
+543,276,2025-05-31 03:24:16,Delivered,Cash on Delivery
+544,284,2023-05-04 22:32:50,Delivered,PayPal
+545,124,2024-12-03 19:37:56,Shipped,Cash on Delivery
+548,361,2025-01-13 00:31:28,Shipped,Cash on Delivery
+549,46,2022-09-30 00:06:00,Shipped,Cash on Delivery
+550,359,2022-10-22 03:00:18,Processing,Credit Card
+551,187,2024-05-28 08:12:49,Processing,Cash on Delivery
+553,124,2023-04-15 07:53:31,Processing,PayPal
+554,27,2025-06-23 01:59:20,Processing,Credit Card
+556,228,2023-10-17 11:28:14,Shipped,Cash on Delivery
+557,218,2025-06-20 06:43:41,Processing,Credit Card
+558,155,2024-03-07 22:33:47,Processing,PayPal
+559,157,2024-01-19 17:26:13,Delivered,Cash on Delivery
+560,247,2025-04-22 04:26:20,Delivered,PayPal
+561,180,2023-10-21 00:53:09,Delivered,Cash on Delivery
+562,294,2024-10-13 07:46:46,Processing,Credit Card
+563,14,2025-05-31 18:38:04,Delivered,Credit Card
+564,304,2023-05-22 11:05:18,Delivered,Cash on Delivery
+566,272,2022-12-01 12:39:14,Shipped,Credit Card
+567,61,2025-04-14 13:38:45,Shipped,PayPal
+568,298,2023-08-04 19:59:54,Delivered,PayPal
+570,363,2024-03-24 05:37:36,Processing,Credit Card
+573,85,2022-12-16 02:56:57,Delivered,Credit Card
+575,143,2025-02-23 13:07:43,Shipped,Credit Card
+576,102,2023-01-12 06:44:08,Processing,Cash on Delivery
+577,229,2023-04-13 13:19:57,Delivered,Cash on Delivery
+578,274,2023-05-05 05:41:05,Delivered,Cash on Delivery
+581,365,2022-12-16 17:21:07,Processing,Cash on Delivery
+583,270,2025-07-05 06:19:25,Delivered,Cash on Delivery
+584,311,2024-02-03 18:29:02,Shipped,Cash on Delivery
+585,138,2025-01-29 12:18:20,Shipped,PayPal
+587,56,2024-02-07 07:56:39,Delivered,PayPal
+588,194,2023-11-16 23:43:03,Shipped,PayPal
+589,283,2022-09-23 02:05:10,Processing,Cash on Delivery
+590,336,2024-06-07 21:51:18,Shipped,Cash on Delivery
+591,220,2024-02-10 14:24:44,Processing,PayPal
+592,354,2025-04-10 06:06:03,Shipped,Cash on Delivery
+593,232,2023-03-12 07:52:38,Delivered,PayPal
+594,195,2025-04-12 10:20:59,Processing,Credit Card
+595,376,2025-01-04 18:23:43,Shipped,Cash on Delivery
+596,202,2023-12-22 14:06:56,Delivered,Credit Card
+597,99,2024-08-26 14:17:45,Shipped,Credit Card
+598,183,2025-01-15 04:04:04,Delivered,Credit Card
+599,322,2024-11-29 00:45:09,Processing,PayPal
+600,258,2024-03-22 05:35:55,Delivered,Credit Card
+601,127,2025-08-23 19:15:08,Delivered,Credit Card
+602,303,2023-06-08 01:23:30,Processing,Cash on Delivery
+603,24,2023-05-19 09:29:19,Shipped,Cash on Delivery
+604,176,2024-11-18 07:16:35,Processing,PayPal
+607,36,2024-10-20 06:40:15,Delivered,Credit Card
+609,284,2024-07-21 16:09:44,Shipped,Cash on Delivery
+612,235,2023-06-18 17:59:30,Delivered,Credit Card
+614,150,2024-01-09 04:41:46,Shipped,Cash on Delivery
+615,1,2025-01-07 20:22:10,Shipped,PayPal
+616,147,2024-12-07 23:33:12,Processing,PayPal
+618,324,2025-03-25 20:25:05,Shipped,PayPal
+620,99,2024-07-24 18:41:11,Shipped,Credit Card
+621,220,2024-03-25 05:06:38,Shipped,Credit Card
+622,51,2023-10-02 05:49:02,Shipped,PayPal
+623,306,2024-04-06 13:23:47,Processing,Cash on Delivery
+625,108,2023-04-06 07:00:02,Shipped,Cash on Delivery
+626,263,2024-12-30 15:16:56,Processing,Credit Card
+629,115,2023-05-30 04:00:34,Shipped,Cash on Delivery
+633,201,2025-06-04 23:20:56,Delivered,Credit Card
+634,116,2023-12-03 10:58:09,Shipped,Credit Card
+635,106,2023-06-24 22:13:55,Processing,Cash on Delivery
+636,180,2024-10-26 07:40:51,Delivered,Cash on Delivery
+637,63,2024-08-18 01:34:24,Delivered,Cash on Delivery
+638,8,2025-03-27 11:23:10,Shipped,PayPal
+640,363,2025-01-26 18:50:54,Shipped,PayPal
+641,175,2024-08-04 22:28:24,Delivered,Credit Card
+642,93,2023-03-13 22:32:20,Shipped,Cash on Delivery
+643,213,2024-07-14 18:42:59,Delivered,Cash on Delivery
+644,38,2024-07-26 17:01:26,Delivered,Credit Card
+645,7,2023-06-20 09:29:48,Processing,Credit Card
+647,289,2023-07-02 20:57:38,Delivered,Credit Card
+648,295,2024-09-26 04:51:11,Shipped,Credit Card
+649,316,2025-04-10 22:17:01,Processing,PayPal
+650,48,2023-09-03 12:09:25,Shipped,Credit Card
+652,207,2025-01-29 08:44:56,Processing,PayPal
+653,16,2024-01-24 12:16:30,Delivered,PayPal
+654,201,2023-12-11 10:24:16,Processing,Cash on Delivery
+655,268,2022-09-21 08:52:50,Processing,Credit Card
+657,264,2025-03-28 21:58:44,Processing,PayPal
+658,118,2022-09-19 16:53:36,Delivered,Credit Card
+659,260,2024-06-08 13:20:26,Delivered,Credit Card
+660,33,2024-04-05 19:50:37,Delivered,Credit Card
+662,314,2025-01-11 04:10:32,Delivered,Cash on Delivery
+663,196,2024-06-11 02:25:00,Processing,PayPal
+664,326,2024-10-24 03:52:33,Processing,PayPal
+666,330,2024-03-25 06:42:19,Delivered,Credit Card
+668,105,2024-09-14 16:12:00,Shipped,Cash on Delivery
+670,324,2024-06-20 21:33:07,Processing,Credit Card
+671,114,2023-10-07 21:30:51,Processing,PayPal
+672,131,2024-12-26 00:07:13,Delivered,Credit Card
+673,39,2022-09-05 11:52:01,Processing,PayPal
+674,339,2024-02-01 22:43:43,Processing,Cash on Delivery
+675,227,2025-08-05 23:06:18,Delivered,Credit Card
+676,171,2024-09-06 17:13:49,Shipped,Cash on Delivery
+677,73,2022-09-11 05:25:29,Processing,Credit Card
+678,10,2023-08-04 09:45:15,Shipped,PayPal
+679,292,2023-01-28 21:22:52,Processing,Credit Card
+680,347,2025-03-03 11:58:04,Processing,Credit Card
+681,200,2023-10-14 17:29:36,Processing,Credit Card
+682,340,2023-01-17 00:45:40,Processing,Cash on Delivery
+683,89,2025-02-14 11:56:54,Shipped,Credit Card
+684,106,2024-01-03 19:06:10,Delivered,Credit Card
+685,12,2025-05-01 21:27:03,Delivered,Credit Card
+686,342,2025-05-04 19:12:49,Processing,Credit Card
+687,312,2023-11-21 02:21:54,Shipped,Cash on Delivery
+688,59,2024-01-02 00:59:49,Delivered,Cash on Delivery
+689,312,2023-01-24 11:20:54,Shipped,PayPal
+691,289,2025-07-08 14:14:13,Delivered,Credit Card
+692,338,2025-03-13 07:47:26,Processing,Cash on Delivery
+693,166,2025-03-29 16:46:28,Shipped,PayPal
+694,295,2025-02-04 07:58:40,Shipped,PayPal
+695,268,2024-12-01 20:08:12,Delivered,Credit Card
+696,71,2025-04-10 18:02:36,Shipped,Cash on Delivery
+697,248,2022-10-19 17:59:32,Shipped,Credit Card
+698,340,2025-03-19 16:04:16,Delivered,Cash on Delivery
+700,214,2022-11-03 02:43:20,Shipped,Cash on Delivery
+704,26,2025-01-10 17:28:15,Delivered,Cash on Delivery
+706,311,2024-11-14 16:44:04,Shipped,PayPal
+707,187,2024-07-24 01:54:28,Shipped,PayPal
+710,373,2023-06-25 23:44:18,Delivered,PayPal
+711,226,2025-03-01 22:59:29,Processing,PayPal
+712,289,2024-04-17 10:59:09,Processing,Credit Card
+713,354,2023-10-22 15:46:52,Delivered,Credit Card
+714,347,2024-11-30 16:14:40,Shipped,Credit Card
+715,68,2023-03-09 17:11:22,Processing,Credit Card
+718,259,2023-02-05 01:17:18,Shipped,Credit Card
+719,60,2024-08-05 17:03:29,Processing,Credit Card
+721,287,2025-01-19 08:38:23,Delivered,Cash on Delivery
+722,159,2023-11-13 05:16:43,Delivered,Credit Card
+723,292,2022-12-13 21:49:11,Shipped,Credit Card
+724,205,2025-03-27 15:37:50,Shipped,PayPal
+725,87,2022-10-10 23:07:49,Delivered,Cash on Delivery
+726,254,2024-12-16 04:35:09,Processing,Cash on Delivery
+727,23,2025-06-09 18:56:30,Delivered,Cash on Delivery
+728,151,2025-08-18 06:52:57,Processing,Cash on Delivery
+729,73,2024-05-01 09:23:50,Processing,Credit Card
+730,29,2023-08-19 23:21:44,Shipped,Credit Card
+732,79,2023-08-30 16:12:07,Shipped,Credit Card
+733,241,2022-11-04 23:49:47,Processing,Cash on Delivery
+735,204,2024-12-27 04:39:14,Shipped,PayPal
+737,165,2024-01-26 06:56:01,Delivered,PayPal
+738,204,2023-04-03 08:30:59,Processing,Cash on Delivery
+739,102,2025-04-08 09:43:10,Delivered,PayPal
+740,71,2023-10-11 15:17:08,Delivered,Cash on Delivery
+741,307,2025-03-25 18:15:14,Shipped,Credit Card
+742,349,2023-06-02 09:43:05,Shipped,Credit Card
+743,217,2024-08-09 07:12:14,Shipped,PayPal
+745,365,2024-05-24 07:40:26,Delivered,Cash on Delivery
+747,86,2023-03-21 17:59:01,Processing,Credit Card
+749,136,2025-07-08 14:01:23,Delivered,Cash on Delivery
+751,207,2025-02-24 09:02:33,Shipped,PayPal
+753,359,2024-03-12 11:56:45,Shipped,PayPal
+754,352,2024-06-28 08:45:04,Shipped,Cash on Delivery
+755,329,2023-09-09 00:19:00,Delivered,Cash on Delivery
+757,128,2023-02-01 01:16:59,Delivered,PayPal
+758,49,2024-12-23 11:44:54,Delivered,PayPal
+761,375,2023-12-07 18:21:35,Delivered,Cash on Delivery
+762,89,2023-01-19 08:14:39,Shipped,Cash on Delivery
+763,48,2024-09-07 00:32:21,Delivered,PayPal
+764,287,2025-02-25 22:26:38,Delivered,PayPal
+765,176,2022-12-18 13:40:07,Shipped,PayPal
+767,52,2024-07-03 02:10:47,Processing,PayPal
+768,252,2025-04-21 23:46:09,Delivered,Cash on Delivery
+769,334,2024-09-11 03:24:00,Processing,Cash on Delivery
+770,366,2024-09-01 08:54:06,Processing,Credit Card
+772,363,2025-06-16 15:48:44,Delivered,PayPal
+773,380,2025-04-27 21:15:06,Processing,Cash on Delivery
+775,98,2024-07-21 01:40:22,Processing,PayPal
+776,105,2024-02-11 19:56:21,Processing,Credit Card
+777,39,2023-07-08 17:17:19,Delivered,Credit Card
+778,146,2023-12-23 04:51:27,Delivered,Credit Card
+780,30,2023-11-17 18:58:50,Processing,Credit Card
+781,323,2024-10-10 02:50:18,Processing,Cash on Delivery
+783,329,2023-09-13 02:04:47,Delivered,PayPal
+784,16,2024-05-30 13:21:10,Shipped,Credit Card
+785,250,2024-07-25 15:39:17,Shipped,PayPal
+786,338,2025-02-06 06:43:38,Shipped,Credit Card
+788,312,2024-02-27 16:48:29,Delivered,Cash on Delivery
+789,220,2022-10-18 05:48:56,Delivered,Credit Card
+790,60,2025-02-03 13:10:25,Shipped,Credit Card
+791,123,2024-04-05 12:20:21,Processing,Cash on Delivery
+792,208,2024-09-06 20:21:36,Delivered,Cash on Delivery
+795,93,2023-09-30 07:00:38,Delivered,Credit Card
+797,74,2023-01-14 05:58:29,Processing,Credit Card
+798,279,2024-11-11 02:50:20,Delivered,Cash on Delivery
+799,21,2025-01-02 08:06:34,Delivered,Credit Card
+800,165,2024-05-10 20:04:46,Processing,PayPal
+801,34,2023-04-11 08:43:30,Shipped,PayPal
+802,368,2023-10-24 02:13:49,Shipped,Cash on Delivery
+803,161,2022-09-13 07:32:41,Processing,Cash on Delivery
+804,203,2024-11-15 12:04:39,Delivered,Cash on Delivery
+805,372,2025-03-02 23:54:58,Shipped,Cash on Delivery
+806,291,2025-03-26 22:39:29,Delivered,Cash on Delivery
+807,361,2024-08-25 23:33:46,Delivered,Cash on Delivery
+808,227,2025-05-24 04:31:07,Delivered,PayPal
+811,72,2023-03-18 08:53:20,Delivered,Credit Card
+812,288,2024-03-15 02:18:32,Delivered,Cash on Delivery
+813,364,2024-05-09 21:53:38,Delivered,Cash on Delivery
+814,239,2025-07-18 08:27:33,Delivered,PayPal
+815,324,2025-07-14 20:31:58,Shipped,Cash on Delivery
+818,222,2025-06-14 17:10:31,Processing,Cash on Delivery
+819,148,2023-06-25 04:00:12,Shipped,Credit Card
+821,173,2024-07-21 14:02:03,Processing,Cash on Delivery
+822,339,2022-12-19 21:24:55,Processing,PayPal
+823,144,2023-07-31 08:00:30,Shipped,PayPal
+826,164,2025-01-30 02:03:34,Processing,PayPal
+827,235,2025-08-15 12:41:05,Shipped,Cash on Delivery
+828,15,2025-06-07 14:04:16,Delivered,Credit Card
+829,335,2024-03-22 20:57:42,Shipped,Credit Card
+830,94,2024-03-09 19:35:32,Shipped,Cash on Delivery
+831,120,2024-09-08 03:48:57,Shipped,PayPal
+832,320,2025-05-13 06:18:53,Delivered,Credit Card
+833,84,2023-03-23 16:46:04,Shipped,PayPal
+834,105,2024-08-11 00:14:04,Delivered,PayPal
+835,218,2025-05-31 20:21:12,Shipped,Cash on Delivery
+836,234,2024-11-20 23:27:19,Shipped,Cash on Delivery
+837,218,2023-11-25 12:34:53,Delivered,Credit Card
+838,166,2025-07-14 21:22:32,Shipped,Cash on Delivery
+841,29,2024-04-26 14:38:56,Shipped,Credit Card
+842,340,2025-06-11 03:49:55,Processing,Credit Card
+843,367,2025-06-28 04:34:50,Shipped,PayPal
+844,375,2024-01-26 17:14:04,Delivered,Credit Card
+845,7,2025-02-21 14:36:57,Processing,Credit Card
+848,168,2024-05-27 22:25:46,Processing,PayPal
+849,116,2023-09-14 16:55:58,Processing,PayPal
+850,50,2024-12-03 02:03:43,Delivered,PayPal
+851,165,2024-10-25 02:08:56,Delivered,PayPal
+852,131,2024-08-16 02:55:25,Processing,Credit Card
+853,243,2024-03-18 17:50:52,Delivered,PayPal
+854,326,2024-10-29 13:10:46,Shipped,Cash on Delivery
+855,267,2023-04-28 09:50:17,Delivered,PayPal
+856,57,2023-09-22 18:24:41,Delivered,Credit Card
+857,291,2023-06-01 15:24:30,Delivered,PayPal
+858,80,2025-03-09 14:15:14,Delivered,PayPal
+859,235,2025-08-06 02:44:47,Shipped,Cash on Delivery
+860,145,2023-03-02 22:26:42,Processing,Cash on Delivery
+863,282,2023-05-30 05:58:08,Processing,Cash on Delivery
+864,259,2024-03-24 22:11:06,Delivered,PayPal
+865,77,2022-09-28 22:52:39,Shipped,PayPal
+866,323,2025-02-07 10:26:59,Shipped,PayPal
+867,168,2024-12-13 06:02:40,Delivered,Cash on Delivery
+869,253,2025-08-23 20:01:14,Delivered,Cash on Delivery
+870,130,2025-06-26 17:53:19,Delivered,Cash on Delivery
+872,346,2024-02-29 09:17:18,Delivered,Cash on Delivery
+873,185,2024-04-19 22:45:46,Delivered,Credit Card
+875,284,2023-09-28 06:15:19,Processing,Credit Card
+877,238,2023-05-02 14:29:47,Processing,PayPal
+878,139,2023-11-29 08:27:03,Processing,Cash on Delivery
+879,79,2024-08-30 19:09:38,Shipped,Credit Card
+880,98,2024-07-25 00:58:33,Shipped,Cash on Delivery
+881,372,2025-06-27 08:36:16,Shipped,Credit Card
+882,365,2023-09-09 14:59:46,Processing,PayPal
+884,324,2025-02-09 06:33:36,Delivered,Credit Card
+886,155,2023-04-26 05:16:37,Shipped,Credit Card
+887,40,2025-08-01 09:19:32,Processing,PayPal
+889,303,2023-09-12 10:29:11,Processing,PayPal
+890,144,2024-10-09 04:58:56,Shipped,PayPal
+891,151,2024-02-13 11:09:03,Delivered,Cash on Delivery
+892,146,2024-11-02 09:47:24,Delivered,PayPal
+894,123,2025-05-06 09:29:55,Delivered,PayPal
+895,3,2024-10-31 16:08:06,Delivered,Cash on Delivery
+896,185,2025-03-17 03:37:19,Processing,Cash on Delivery
+897,131,2025-01-10 21:12:38,Shipped,PayPal
+898,21,2024-12-08 23:50:27,Processing,Credit Card
+900,215,2024-03-18 04:29:24,Processing,PayPal
+901,259,2023-05-09 08:43:42,Shipped,Credit Card
+902,12,2024-05-02 02:16:16,Shipped,PayPal
+903,209,2023-04-26 05:39:05,Delivered,Credit Card
+904,204,2024-09-22 02:31:45,Delivered,PayPal
+907,79,2022-10-20 05:11:22,Processing,Cash on Delivery
+908,273,2022-09-11 08:54:33,Processing,Credit Card
+909,167,2025-06-12 20:12:22,Shipped,PayPal
+910,26,2023-08-04 17:21:40,Processing,PayPal
+912,354,2025-02-19 20:19:02,Delivered,Cash on Delivery
+913,63,2023-09-15 15:51:51,Delivered,Cash on Delivery
+914,314,2024-08-20 06:38:43,Delivered,PayPal
+915,170,2025-03-02 08:58:16,Delivered,PayPal
+916,41,2022-08-30 12:08:28,Processing,Credit Card
+917,134,2023-08-09 02:11:21,Delivered,Cash on Delivery
+918,311,2025-05-22 15:47:12,Processing,Credit Card
+919,354,2023-09-01 01:46:52,Processing,PayPal
+920,57,2025-08-13 06:10:17,Shipped,Credit Card
+921,301,2024-01-02 11:57:20,Shipped,Cash on Delivery
+922,1,2023-07-16 04:16:28,Shipped,Cash on Delivery
+923,205,2023-04-17 01:33:41,Delivered,Credit Card
+924,215,2025-08-01 10:50:26,Delivered,Credit Card
+925,143,2023-12-30 12:07:24,Shipped,PayPal
+926,147,2022-12-26 03:44:59,Processing,Cash on Delivery
+927,237,2023-01-10 14:48:59,Delivered,Cash on Delivery
+928,216,2023-04-19 04:06:24,Delivered,PayPal
+929,68,2025-04-25 19:42:50,Shipped,PayPal
+930,329,2024-11-19 18:32:40,Delivered,PayPal
+932,307,2025-08-24 10:50:03,Processing,Cash on Delivery
+933,204,2024-07-30 09:32:14,Shipped,PayPal
+934,170,2024-10-25 09:49:07,Shipped,PayPal
+936,116,2023-08-10 06:44:15,Processing,Credit Card
+938,342,2023-06-13 19:13:55,Processing,PayPal
+939,169,2022-10-30 04:32:13,Delivered,Cash on Delivery
+940,22,2024-10-30 21:55:09,Processing,PayPal
+941,372,2023-09-07 06:10:31,Delivered,Cash on Delivery
+945,143,2023-07-09 16:43:52,Shipped,Cash on Delivery
+946,288,2023-06-21 18:39:59,Processing,Credit Card
+947,72,2024-07-01 15:31:04,Processing,Credit Card
+948,78,2023-05-25 16:44:42,Shipped,Credit Card
+949,222,2024-10-09 04:31:16,Processing,Credit Card
+950,138,2024-05-22 20:52:26,Processing,Cash on Delivery
+952,204,2025-08-02 00:04:20,Processing,Cash on Delivery
+954,303,2023-09-17 04:53:24,Processing,PayPal
+956,108,2024-03-11 19:16:54,Processing,Credit Card
+957,314,2024-07-06 02:31:28,Delivered,Credit Card
+958,303,2023-04-01 01:34:50,Shipped,Cash on Delivery
+959,126,2023-07-14 04:46:54,Shipped,Cash on Delivery
+960,165,2025-04-03 11:05:10,Shipped,Credit Card
+961,378,2023-08-02 13:47:26,Delivered,Credit Card
+962,278,2023-07-10 06:32:41,Shipped,Credit Card
+963,289,2024-02-07 14:10:31,Processing,Cash on Delivery
+964,185,2025-08-18 22:54:48,Delivered,Credit Card
+965,218,2024-06-15 10:28:49,Delivered,Cash on Delivery
+966,194,2025-05-02 01:13:52,Processing,Cash on Delivery
+967,192,2024-10-10 21:28:02,Shipped,Credit Card
+969,57,2024-02-04 23:58:15,Shipped,PayPal
+970,24,2024-07-28 12:59:40,Delivered,Credit Card
+971,83,2025-06-09 16:59:22,Delivered,Cash on Delivery
+972,297,2024-11-14 04:13:58,Processing,Credit Card
+974,79,2023-01-18 15:01:27,Shipped,Credit Card
+975,347,2022-11-13 17:36:41,Shipped,Credit Card
+976,43,2024-04-02 17:34:27,Shipped,Cash on Delivery
+977,166,2024-08-15 09:36:40,Delivered,Cash on Delivery
+979,219,2023-09-24 03:12:19,Shipped,PayPal
+980,16,2025-08-06 02:39:14,Processing,Cash on Delivery
+981,372,2024-03-31 10:02:31,Processing,PayPal
+982,254,2024-01-06 16:49:39,Processing,Cash on Delivery
+983,104,2023-12-20 00:56:28,Delivered,Credit Card
+985,114,2023-03-27 22:01:49,Shipped,Credit Card
+986,378,2023-07-01 13:12:27,Shipped,Credit Card
+988,123,2025-05-20 19:50:50,Delivered,Cash on Delivery
+989,290,2023-01-21 18:12:06,Delivered,Credit Card
+990,83,2023-12-17 07:16:03,Delivered,Cash on Delivery
+991,296,2024-05-26 12:46:40,Delivered,PayPal
+992,368,2023-05-27 15:25:25,Shipped,Credit Card
+993,364,2023-09-30 03:34:50,Shipped,PayPal
+994,131,2023-08-19 21:52:42,Processing,PayPal
+995,368,2024-11-10 03:34:59,Processing,Cash on Delivery
+996,338,2024-08-10 07:08:26,Delivered,Credit Card
+998,206,2024-04-17 14:35:24,Delivered,PayPal
+1000,109,2024-01-11 20:42:56,Processing,PayPal
